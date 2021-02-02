@@ -229,9 +229,10 @@ Ticketmaster client:
 https://www.ticketmaster.com/
 The ticketmaster client searchers for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
 
-Ticketmaster
+Ticketmaster API:
 https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
-Eventbrite
+
+Eventbrite API (additional example):
 https://www.eventbrite.com/platform/docs/introduction
 
 ## Resources allocation
