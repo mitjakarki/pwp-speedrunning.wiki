@@ -225,7 +225,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-
+Ticketmaster client:
+https://www.ticketmaster.com/
+Ticketmaster
+https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
+Eventbrite
+https://www.eventbrite.com/platform/docs/introduction
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
