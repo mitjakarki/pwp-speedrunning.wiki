@@ -119,6 +119,20 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |email|String|64 length||Unique, not null||
 |nationality|int|||not null|Countries.id| 
 
+:pencil2: *Table Users*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int||Primarykey for identifying events|Unique||
+|name|String||64 length|not null, Unique||
+|max_tickets|int||maximum amount of ticket slots|not null||
+|ticket_price|int||Price in EUR of the ticket|||
+|status|String|16 length||||
+|||||||
+|||||||
+|||||||
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
