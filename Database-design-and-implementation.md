@@ -119,7 +119,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |email|String|64 length||Unique, not null||
 |nationality|int|||not null|Countries.id| 
 
-:pencil2: *Table Users*
+:pencil2: *Table Events*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -127,12 +127,28 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |id|int||Primarykey for identifying events|Unique||
 |name|String|64 length||not null, Unique||
 |max_tickets|int||maximum amount of ticket slots|not null||
-|ticket_price|int||Price in EUR of the ticket|||
+|ticket_price|Float||Price in EUR of the ticket|||
 |status|String|16 length||not null||
 |event_start|DateTime|||not null||
 |event_manager|int||User who made the event|not null|Users.id|
 |area|String|64 length|The event location region or area|not null|areas.name|
 
+:pencil2: *Table Areas*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int||Primarykey for identifying events|Unique||
+|name|String|64 length|An area or region inside a country|not null||
+|coutnry|int||The country ID|not null|Countries.id|
+
+:pencil2: *Table Countries*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|||||||
+|||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
