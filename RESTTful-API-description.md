@@ -227,6 +227,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 Ticketmaster client:
 https://www.ticketmaster.com/
+The ticketmaster client searchers for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
+
 Ticketmaster
 https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
 Eventbrite
