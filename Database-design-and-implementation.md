@@ -117,7 +117,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |last_name|String|32 length||not null||
 |birth_date|Date|||not null||
 |email|String|64 length||Unique, not null||
-|nationality|int|||not null|Countries.id| 
+|nationality|String|32 length||not null|Countries.id| 
 
 :pencil2: *Table Events*
 
@@ -138,17 +138,38 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|int||Primarykey for identifying events|Unique||
+|id|int||Primarykey for identifying areas|Unique||
 |name|String|64 length|An area or region inside a country|not null||
-|coutnry|int||The country ID|not null|Countries.id|
+|country|String|32 length|The country ID|not null|Countries.country|
 
 :pencil2: *Table Countries*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|||||||
-|||||||
+|country|String|32 length||not null, unique||
+|timezone|DateTime|||||
+|currency|String|3 length||||
+
+:pencil2: *Table Reservations*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int||Primarykey for identifying reservations|Unique||
+|user_id|int||User who made the reservation|not null|users.id|
+|event_id|int|||not null|events.id|
+|paid|Bool|True or False|If the customer has paid the reservation|not null||
+|created_at|Datetime||When the reservation was made|not null||
+
+:pencil2: *Table Tickets*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|int||Primarykey for identifying tickets|Unique||
+|reservation_id|int||||Reservations.id|
+|Type|String|16 length||What type of the ticket is. (VIP, Upper class, Lower class)||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
