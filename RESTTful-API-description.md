@@ -10,7 +10,9 @@
 </summary>
 
 <bloquote>
-This chapter must provide a good overview of the Web API that your group is going to develop during the course. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
+This Web API provides a ticket system where users can list nearby events and make reservations for tickets for them. Registered users can list events by location and see each event's tickets available. The Web API takes control of users personal details and keeps count about reservations. System also provides more specific information about the events like the schedule, status, and area. Users can see if the ticket is paid and sees his own reserved tickets for events.
+
+
 
 In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember that client and Web API should be totally decoupled.
 
