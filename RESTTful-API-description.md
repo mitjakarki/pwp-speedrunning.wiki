@@ -140,6 +140,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
+
 The API provides users to buy tickets. The client contains a search that lists events nearby for the selected location. Each event specifies a name, a amount of tickets available, price, event schedule, manager and the location. Events has status for their reservations. A user has a profile. Users are registered to the system so that it takes their names, birth dates, email addresses, and nationality. The user details have the status of his reservations for events.
 
 ## API uses
