@@ -117,7 +117,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |last_name|String|32 length||not null||
 |birth_date|Date|||not null||
 |email|String|64 length||Unique, not null||
-|nationality|String|32 length||not null|Countries.id| 
+|nationality|String|32 length||not null|Countries.country| 
 
 :pencil2: *Table Events*
 
