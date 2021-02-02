@@ -25,7 +25,7 @@ In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember
 </details>
 
 ---
-This Web API provides a ticket system where users can list nearby events and make reservations for tickets for them. Registered users can list events by location and see each event's tickets available. The Web API takes control of users personal details and keeps count about reservations. System also provides more specific information about the events like the schedule, status, and area. Users can see if the ticket is paid and sees his own reserved tickets for events.
+
 ---
 <details>
 <summary>
