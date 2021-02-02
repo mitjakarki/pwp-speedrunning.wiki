@@ -91,8 +91,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *This Web API provides a ticket system where users can list nearby events and make reservations for tickets for them. Registered users can list events by location and see each event's tickets available. The Web API keeps control of the users personal details and keeps count about user's reservations. System also provides more specific information about the events like the schedule, status, and area. Users can see if the ticket is paid and sees his own reserved tickets for events.*
+:pencil2: *Write your text here*
 
+This Web API provides a ticket system where users can list nearby events and make reservations for tickets for them. Registered users can list events by location and see each event's tickets available. The Web API keeps control of the users personal details and keeps count about user's reservations. System also provides more specific information about the events like the schedule, status, and area. Users can see if the ticket is paid and sees his own reserved tickets for events.
 ## Main concepts and relations
 ---
 <details>
