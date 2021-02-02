@@ -172,6 +172,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Type|String|16 length||What type of the ticket is. (VIP, Upper class, Lower class)||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![Database diagram](https://github.com/mitjakarki/pwp-speedrunning/raw/master/DataBaseDiagram.png)
 
 ## Database implementation
 ---
