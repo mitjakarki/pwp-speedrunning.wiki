@@ -93,11 +93,14 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write your text here*
 
-This Web API provides a ticket system where users can list nearby events and make reservations for tickets for them. Registered users can list events by location and see each event's tickets available. The Web API keeps control of the users personal details and keeps count about user's reservations. System also provides more specific information about the events like the schedule, status, and area. Users can see if the ticket is paid and sees his own reserved tickets for events.
+This Web API provides functionalities as listing nearby events and making reservations for them. Events can be listed by location and each event provides information about their available tickets. The Web API keeps control of the user and event details and keeps count about user's reservations. System also provides more specific information about the events like the schedule and area. Also status for the events and for the reservations are shown and 
+manageable by the users. Users are registered by their personal information and the API keeps them controlled as profiles to make the reservation information reliable and trustful for clients.
 
 For RESTful API, it is a web service which uses REST technology. It's commonly used architecture style in communications in terms of web services development. RESTful API uses HTTP requests for managing data. Used methods are GET where data is retrieved, PUT where data is modified, POST where data is created and DELETE where data is deleted.
 
-In case of our Web API – Ticket System – it provides some functionalities to users such as; retrieve events and their information by listing them together when user searches events by wanted location. Users can add and edit reservations online for the events that have available tickets left. Event keeps information that is beneficial for users and organizers. User profiles makes the system reliable for users and gives more details for organizers. 
+In case of our Web API – Ticket System – it provides some functionalities to users such as; retrieve events and their information by listing them together when user searches events by wanted location. Users can add and edit reservations online for the events that have available tickets left. Event keeps information that is beneficial for users and organizers. The Web API gives information for users that helps to plan their event schedules and possible other related arranging. User profiles makes the system reliable for users and gives more details for organizers. 
+
+Our Web API is useful for the need of making a market system for events that provide real time information about them. With this API system users can provide information as schedule and location to help then system users to make their arrangements. Also it provides the selling possibility as a market for the event organizers to show customers the upcoming events. System is simple and smooth service with low cost to provide a perfect customer experience.
 
 ## Main concepts and relations
 ---
