@@ -255,6 +255,8 @@ Ticketmaster client:
 https://www.ticketmaster.com/
 The ticketmaster client searchers for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
 
+Ticketmaster helps to sell event tickets and help to get visibility for the client events. It is also possible to personalize the ticket selling per event. Ticketmaster offers custom solutions for partners.
+
 Ticketmaster API:
 https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
 
