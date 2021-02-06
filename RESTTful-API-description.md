@@ -150,7 +150,16 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
-The API provides users to buy tickets. The client contains a search that lists events nearby for the selected location. Each event specifies a name, a amount of tickets available, price, event schedule, manager and the location. Events has status for their reservations. A user has a profile. Users are registered to the system so that it takes their names, birth dates, email addresses, and nationality. The user details have the status of his reservations for events.
+The API is intended to be used by users and provide specific functionalities to each user. The environment that the API provides has lists of events and users where users can get manage the events.
+
+Events are goods that users can request to make a reservation for or create new ones for other users to make reservations. Every event contains detailed information for the event area, status, schedule, event managers, available tickets for reservations and also the information for the additional resources like locations and reservations.
+
+Available tickets are connected to its parent event and represents the reservation availability of them. Tickets gets unique information about their self so they are only reserved ones and only for one user. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
+
+For completion of a reservation, a user must send a request where a payment of a specific amount of currency will get transferred for the event. Request gets accepted by the event if the ticket is available. Ticket gets it's payment status as paid. A request has an event user, a buyer profile and a reference to the ticket that is wanted to be reserved.
+
+Users are agents in the environment who perform the actions for the events and requests. An consumer user can add, or delete reservations for tickets. It has a user profile which contains additional information for recognizing it's person. The consumer user can add, delete and modify his/her user profile details. An event organizer user can add and delete events or modify existing ones. Users can also access the information for the events and additional details without changing them.
+
 
 ## API uses
 ---
