@@ -199,7 +199,15 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: *Write here your text*
+API uses
 
+Our developed API – Ticket System - can be used by large number of clients such as; festival ticket system, cinema ticket system, a theater ticket system, a conference reservation system, and so on.
+
+Client – 1: For a festival ticket system, our API is probably the most targeted. In festival ticket systems users are most likely searching their wanted events with location and content. Events are mostly detailed with schedule, availability and additional information for buyers. So a consumer can see the details that are the most important for decision making. Is there tickets left, how much is the ticket and when and where the event will be performed. 
+
+Client – 2: We also think our API would be useful for any ticket reservation types as; Movie theater. In terms of going to movies, people can see the available time slot and the movie and they can reserve the ticket for the movie they prefer. For the theater they set up the events when movies are shown and see how the events get full by viewers.
+
+Also possible ideas may be for having this kind of system for reservations for conferences that have participation fees.
 
 
 ## Related work
