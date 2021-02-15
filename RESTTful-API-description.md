@@ -150,16 +150,19 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
-The API is intended to be used by users and provide specific functionalities to each user. The environment that the API provides has lists of events and users where users can get manage the events.
+The API is intended to be used by human users via an interface and provide specific functionalities to each user. The environment that the API provides has lists of events and users where users can manage the events.
 
 Events are goods that users can request to make a reservation for or create new ones for other users to make reservations. Every event contains detailed information for the event area, status, schedule, event managers, available tickets for reservations and also the information for the additional resources like locations and reservations.
 
-Available tickets are connected to its parent event and represents the reservation availability of them. Tickets gets unique information about their self so they are only reserved ones and only for one user. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
+Available tickets are connected to its parent event and represents the reservation availability of them. Tickets get unique information about theirselves so they are only reserved ones and only for one user. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
 
-For completion of a reservation, a user must send a request where a payment of a specific amount of currency will get transferred for the event. Request gets accepted by the event if the ticket is available. Ticket gets it's payment status as paid. A request has an event user, a buyer profile and a reference to the ticket that is wanted to be reserved.
+For completion of a reservation, a user must send a request where a payment of a specific amount of currency will get transferred for the event. Request gets accepted by the event if the ticket is available. Ticket gets its payment status as paid. A request has an event user, a buyer profile and a reference to the ticket that is wanted to be reserved.
 
-Users are agents in the environment who perform the actions for the events and requests. An consumer user can add, or delete reservations for tickets. It has a user profile which contains additional information for recognizing it's person. The consumer user can add, delete and modify his/her user profile details. An event organizer user can add and delete events or modify existing ones. Users can also access the information for the events and additional details without changing them.
+Users are agents in the environment in which they perform actions for the events and requests. A consumer user can add or delete reservations for tickets. It has a user profile which contains additional information for recognizing it's person. The consumer user can add, delete and modify his/her user profile details. An event organizer user can add and delete events or modify existing ones. Users can also access the information for the events and additional details without changing them.
 
+Diagram of the concept relations:
+
+![Database diagram](https://github.com/mitjakarki/pwp-speedrunning/raw/master/DataBaseDiagram.png)
 
 ## API uses
 ---
@@ -203,7 +206,7 @@ API uses
 
 Our developed API – Ticket System - can be used by large number of clients such as; festival ticket system, cinema ticket system, a theater ticket system, a conference reservation system, and so on.
 
-Client – 1: For a festival ticket system, our API is probably the most targeted. In festival ticket systems users are most likely searching their wanted events with location and content. Events are mostly detailed with schedule, availability and additional information for buyers. So a consumer can see the details that are the most important for decision making. Is there tickets left, how much is the ticket and when and where the event will be performed. 
+Client – 1: For a festival ticket system, our API is probably the most targeted. In festival ticket systems users are most likely searching their wanted events with location and content. Events are mostly detailed with schedule, availability and additional information for buyers. So a consumer can see the details that are the most important for decision making. Are there tickets left, how much is the ticket and when and where the event will be performed. 
 
 Client – 2: We also think our API would be useful for any ticket reservation types as; Movie theater. In terms of going to movies, people can see the available time slot and the movie and they can reserve the ticket for the movie they prefer. For the theater they set up the events when movies are shown and see how the events get full by viewers.
 
@@ -251,17 +254,26 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
-Ticketmaster client:
+#### Ticketmaster Discovery API:
+https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/
+
+The API gives access to a huge database (>230K events) with multiple concert ticket platforms as event sources.
+Events can be retrieved by country, keyword, genre, location, date and venue in several different ways (radius, postal code etc.). In addition to just events, the API provides search functionalities for the listed keywords as well. In other words, the user can for example search for nearby venues or occurences of their favorite genre in their holiday location.
+
+Since this is a global service, the API needs to be quite extensive as well to serve all the different user groups and use cases.
+
+This is a REST API. The available HTTP methods are listed in the documentation. In addition, the docs resemble the course exercise materials a lot.
+
 https://www.ticketmaster.com/
-The ticketmaster client searchers for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
+The ticketmaster client searches for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
 
 Ticketmaster helps to sell event tickets and help to get visibility for the client events. It is also possible to personalize the ticket selling per event. Ticketmaster offers custom solutions for partners.
 
-Ticketmaster API:
-https://developer.ticketmaster.com/products-and-docs/apis/getting-started/
 
-Eventbrite API (additional example):
+#### Eventbrite API (additional example):
 https://www.eventbrite.com/platform/docs/introduction
+
+Eventbrite API is a REST API as well since its listed interface is HTTP methods POST, GET and DELETE.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
