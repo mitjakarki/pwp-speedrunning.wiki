@@ -107,7 +107,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *Table Users*
+:pencil2: *Table User*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -117,9 +117,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |last_name|String|32 length||not null||
 |birth_date|Date|||not null||
 |email|String|64 length||Unique, not null||
-|nationality|String|32 length||not null|Countries.country| 
+|nationality|String|32 length||not null|Country.country| 
 
-:pencil2: *Table Events*
+:pencil2: *Table Event*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -131,18 +131,18 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |status|String|16 length||not null||
 |event_start|DateTime|||not null||
 |event_manager|int||User who made the event|not null|Users.id|
-|area|String|64 length|The event location region or area|not null|areas.name|
+|area|String|64 length|The event location region or area|not null|Area.name|
 
-:pencil2: *Table Areas*
+:pencil2: *Table Area*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int||Primarykey for identifying areas|Unique||
 |name|String|64 length|An area or region inside a country|not null||
-|country|String|32 length|The country ID|not null|Countries.country|
+|country|String|32 length|The country ID|not null|Country.country|
 
-:pencil2: *Table Countries*
+:pencil2: *Table Country*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -151,24 +151,24 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |timezone|DateTime|||||
 |currency|String|3 length||||
 
-:pencil2: *Table Reservations*
+:pencil2: *Table Reservation*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int||Primarykey for identifying reservations|Unique||
-|user_id|int||User who made the reservation|not null|users.id|
-|event_id|int|||not null|events.id|
+|user_id|int||User who made the reservation|not null|user.id|
+|event_id|int|||not null|event.id|
 |paid|Bool|True or False|If the customer has paid the reservation|not null||
 |created_at|Datetime||When the reservation was made|not null||
 
-:pencil2: *Table Tickets*
+:pencil2: *Table Ticket*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int||Primarykey for identifying tickets|Unique||
-|reservation_id|int||||Reservations.id|
+|reservation_id|int||||Reservation.id|
 |Type|String|16 length||What type of the ticket is. (VIP, Upper class, Lower class)||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
