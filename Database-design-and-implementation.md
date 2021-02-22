@@ -117,7 +117,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |last_name|String|32 length||not null||
 |birth_date|Date|||not null||
 |email|String|64 length||Unique, not null||
-|nationality|String|32 length||not null|Country.country| 
+|nationality|String|32 length|||Country.country| 
 
 :pencil2: *Table Event*
 
@@ -130,8 +130,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |ticket_price|Float||Price in EUR of the ticket|||
 |status|String|16 length||not null||
 |event_start|DateTime|||not null||
-|event_manager|int||User who made the event|not null|Users.id|
-|area|String|64 length|The event location region or area|not null|Area.name|
+|event_manager|int||User who made the event||User.id|
+|area_name|String|64 length|The event location region or area||Area.name|
 
 :pencil2: *Table Area*
 
