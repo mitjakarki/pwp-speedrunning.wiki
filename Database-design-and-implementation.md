@@ -309,6 +309,6 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |:------: |:----------:|:----------------:|
 |db implementation and tests| Eetu Laukka |6h| 
 |Planning and meetings| Mitja Kärki |3h| 
-|Planning and meetings| Mitja Kärki |3h| 
+|Planning and meetings| Antti Keränen |3h| 
 |||| 
 |||| 
