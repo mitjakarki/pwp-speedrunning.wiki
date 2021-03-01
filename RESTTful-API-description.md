@@ -93,12 +93,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write your text here*
 
-This Web API provides functionalities as listing nearby events and making reservations for them. Events can be listed by location and each event provides information about their available tickets. The Web API keeps control of the user and event details and keeps count about user's reservations. System also provides more specific information about the events like the schedule and area. Also status for the events and for the reservations are shown and 
-manageable by the users. Users are registered by their personal information and the API keeps them controlled as profiles to make the reservation information reliable and trustful for clients.
-
-For RESTful API, it is a web service which uses REST technology. It's commonly used architecture style in communications in terms of web services development. RESTful API uses HTTP requests for managing data. Used methods are GET where data is retrieved, PUT where data is modified, POST where data is created and DELETE where data is deleted.
-
-In case of our Web API – Ticket System – it provides some functionalities to users such as; retrieve events and their information by listing them together when user searches events by wanted location. Users can add and edit reservations online for the events that have available tickets left. Event keeps information that is beneficial for users and organizers. The Web API gives information for users that helps to plan their event schedules and possible other related arranging. User profiles makes the system reliable for users and gives more details for organizers. 
+This Web API provides provides the functionality to list nearby events and make reservations for them. Events can be listed by geographic location and time. Each event listed contains information about its available tickets.
+To make reservation to events, a user needs to be registered to the system. The Web API keeps control of the user and keeps track of user's reservations. A user may list and manage (add, delete, edit) their reservations via the API.
+Users are registered using their personal information and the API keeps them controlled as profiles to make the reservation information reliable and trustful for clients. 
 
 Our Web API is useful for the need of making a market system for events that provide real time information about them. With this API system users can provide information as schedule and location to help then system users to make their arrangements. Also it provides the selling possibility as a market for the event organizers to show customers the upcoming events. System is simple and smooth service with low cost to provide a perfect customer experience.
 
@@ -150,15 +147,17 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
-The API is intended to be used by human users via an interface and provide specific functionalities to each user. The environment that the API provides has lists of events and users where users can manage the events.
-
 Events are goods that users can request to make a reservation for or create new ones for other users to make reservations. Every event contains detailed information for the event area, status, schedule, event managers, available tickets for reservations and also the information for the additional resources like locations and reservations.
 
-Available tickets are connected to its parent event and represents the reservation availability of them. Tickets get unique information about theirselves so they are only reserved ones and only for one user. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
+Available tickets are connected to its parent event and represents the reservation availability of them. Each ticket is assigned a unique identifier. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
 
-For completion of a reservation, a user must send a request where a payment of a specific amount of currency will get transferred for the event. Request gets accepted by the event if the ticket is available. Ticket gets its payment status as paid. A request has an event user, a buyer profile and a reference to the ticket that is wanted to be reserved.
+As shown in the diagram, a reservation is an instance that combines the information of a ticket and a user. A reservation request gets accepted by the event a ticket is available to the requested event. A reservation holds metadata: its payment status and a timestamp.
 
-Users are agents in the environment in which they perform actions for the events and requests. A consumer user can add or delete reservations for tickets. It has a user profile which contains additional information for recognizing it's person. The consumer user can add, delete and modify his/her user profile details. An event organizer user can add and delete events or modify existing ones. Users can also access the information for the events and additional details without changing them.
+Users are agents in the environment in which they perform actions for the events and requests. A consumer user can add or delete reservations for tickets. A consumer user can add, delete and modify their user profile details. An event organizer user can add and delete events or modify existing ones. All users can also access the information for the events and additional details without changing them.
+
+Countries are concepts for providing local information to the users. A user is identified by their country.
+
+An area is the venue where an event is organized. An area entry consists of a country, a non-unique name and an id.
 
 Diagram of the concept relations:
 
@@ -208,10 +207,7 @@ Our developed API – Ticket System - can be used by large number of clients suc
 
 Client – 1: For a festival ticket system, our API is probably the most targeted. In festival ticket systems users are most likely searching their wanted events with location and content. Events are mostly detailed with schedule, availability and additional information for buyers. So a consumer can see the details that are the most important for decision making. Are there tickets left, how much is the ticket and when and where the event will be performed. 
 
-Client – 2: We also think our API would be useful for any ticket reservation types as; Movie theater. In terms of going to movies, people can see the available time slot and the movie and they can reserve the ticket for the movie they prefer. For the theater they set up the events when movies are shown and see how the events get full by viewers.
-
-Also possible ideas may be for having this kind of system for reservations for conferences that have participation fees.
-
+Client – 2: A service where a user could browse culture events near to them. A user does not yet know which event they want to participate in so they will want to browse what is available. In addition to location, a user could browse by event name, date and ticket price.
 
 ## Related work
 ---
@@ -262,7 +258,7 @@ Events can be retrieved by country, keyword, genre, location, date and venue in 
 
 Since this is a global service, the API needs to be quite extensive as well to serve all the different user groups and use cases.
 
-This is a REST API. The available HTTP methods are listed in the documentation. In addition, the docs resemble the course exercise materials a lot.
+This is a REST API since it uses HTTP methods and its resources are available in URLs. The available HTTP methods are listed in the documentation. In addition, the docs resemble the course exercise materials a lot.
 
 https://www.ticketmaster.com/
 The ticketmaster client searches for events nearby a selected location by zip code or area name. Additionally the search can be narrowed by providing the time range or artist or venue name.
@@ -273,13 +269,13 @@ Ticketmaster helps to sell event tickets and help to get visibility for the clie
 #### Eventbrite API (additional example):
 https://www.eventbrite.com/platform/docs/introduction
 
-Eventbrite API is a REST API as well since its listed interface is HTTP methods POST, GET and DELETE.
+Eventbrite API is a REST API as well since its listed interface is HTTP methods POST, GET and DELETE and the content is available in structured URLs. For example, see https://www.eventbrite.com/platform/docs/event-description section *Creating and Updating Structured Content*.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |db diagram and finding related work|Eetu Laukka|2h| 
-|Writing description|Mitja Kärki|2h| 
+|Writing description, fixing desc.|Mitja Kärki|3h| 
 |||| 
 |||| 
 |||| 
