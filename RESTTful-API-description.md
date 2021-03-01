@@ -279,7 +279,7 @@ Eventbrite API is a REST API as well since its listed interface is HTTP methods 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |db diagram and finding related work|Eetu Laukka|2h| 
-|||| 
+|Writing description|Mitja Kärki|2h| 
 |||| 
 |||| 
 |||| 
