@@ -307,7 +307,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|db implementation and tests| Eetu Laukka |6h| 
 |||| 
 |||| 
 |||| 
