@@ -117,11 +117,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Events      | api/events/             |       all existing events               |
+|Event collection      | api/events/             |       all existing events               |
 |Event item       |    api/events/{event}          |       get an event               |
-|Areas       |    api/areas/          |       all existing areas|
+|Area collection       |    api/areas/          |       all existing areas|
 |Area item       |    api/areas/{area}          |       get an area|
-|Areas       |    api/areas/{area}/events/          |       get events by area|
+|Events by area       |    api/areas/{area}/events/          |       get events by area|
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -166,11 +166,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Event collection|X|||X|| 
+|Event item|X|X|||X|  
+|Area collection|X|||X||  
+|Area item|X|X|||X| 
+|Events by area|X|||||  
 
 
 
