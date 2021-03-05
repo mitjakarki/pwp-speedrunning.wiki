@@ -139,7 +139,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|int||Primarykey for identifying areas|Unique||
-|name|String|64 length|An area or region inside a country|not null||
+|name|String|64 length|An area or region inside a country|unique, not null||
 |country|String|32 length|The country ID|not null|Country.country|
 
 :pencil2: *Table Country*
