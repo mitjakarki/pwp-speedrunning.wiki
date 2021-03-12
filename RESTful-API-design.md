@@ -302,7 +302,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Apiary document|Antti Keränen|| 
+|Apiary document|Antti Keränen|5h| 
 |||| 
 |||| 
 |||| 
