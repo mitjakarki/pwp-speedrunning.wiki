@@ -245,7 +245,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+:pencil2: <strong>https://app.apiary.io/pwpspeedrun/editor</strong>
 
 
 
