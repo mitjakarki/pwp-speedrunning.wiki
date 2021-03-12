@@ -245,7 +245,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-<strong>https://pwpspeedrun.docs.apiary.io/#</strong>
+<strong>[Apiary documentation](https://pwpspeedrun.docs.apiary.io/#)</strong>
 
 
 
@@ -302,7 +302,7 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Apiary document|Antti Keränen|| 
 |||| 
 |||| 
 |||| 
