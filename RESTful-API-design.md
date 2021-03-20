@@ -297,12 +297,26 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+### Addressability
+In this API, URIs are used to address a resource. Each resource has their own and unique URI, through which they are accessed; there is no alternate way of access. For example, all the events are available in `api/events/` and nowhere else.
+
+
+### Uniform interface
+In addition to an URI, a request to the API must contain a HTTP method (GET, PUT, etc.) explained earlier in a table in this document.
+For instance, fetching all events can be done with a GET request only.
+
+
+### Connectedness
+As shown in the state machine diagram, all the resources are connected meaning that with successive HTTP requests, every resource is accessible from the base resource (events-all).
+
+### Statelessness
+The server does not keep track of the clients even if a client may do so for the server. Since there is no other interface to the server than HTTP methods, the basic nature of the REST service does not include storing a client's state.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Apiary document|Antti Keränen|5h| 
-|||| 
+|REST conformance|Mitja Kärki|1h| 
 |||| 
 |||| 
