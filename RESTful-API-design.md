@@ -166,11 +166,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Event collection|X|||X|| 
-|Event item|X|X|||X|  
-|Area collection|X|||X||  
-|Area item|X|X|||X| 
-|Events by area|X|||||  
+|Event collection|Retrieve all the events|||Create a new event to the collection|| 
+|Event item|Retrieve specific event|Modifies the event details|||Delete the event|  
+|Area collection|Retrieve all the areas available|||Create a new area||  
+|Area item|Retrieve are information|Modify area information|||Deletes an area| 
+|Events by area|List all events happening in an area|||||  
 
 
 
