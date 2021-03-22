@@ -318,5 +318,5 @@ The server does not keep track of the clients even if a client may do so for the
 |:------: |:----------:|:----------------:|
 |Apiary document|Antti Keränen|5h| 
 |REST conformance|Mitja Kärki|1h| 
-|||| 
+|Resource designs|Eetu Laukka|3h| 
 |||| 
