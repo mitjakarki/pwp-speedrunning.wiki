@@ -303,14 +303,13 @@ In this API, URIs are used to address a resource. Each resource has their own an
 
 ### Uniform interface
 In addition to an URI, a request to the API must contain a HTTP method (GET, PUT, etc.) explained earlier in a table in this document.
-For instance, fetching all events can be done with a GET request only.
-
+For instance, fetching all events can be done with a GET request only. Furthermore, listing all resources is always done with GET, deleting them is always done with DELETE and creating them is done with POST.
 
 ### Connectedness
-As shown in the state machine diagram, all the resources are connected meaning that with successive HTTP requests, every resource is accessible from the base resource (events-all).
+As shown in the state machine diagram, all the resources are connected meaning that with successive HTTP requests, every resource is accessible from the base resource (events-all). The information between a client and the server is transferred in Mason format: a JSON format containing hypermedia.
 
 ### Statelessness
-The server does not keep track of the clients even if a client may do so for the server. Since there is no other interface to the server than HTTP methods, the basic nature of the REST service does not include storing a client's state.
+The server does not keep track of the clients even if a client may do so for the server. A client holds their own state. Since there is no other interface to the server than HTTP methods, the basic nature of the REST service does not include storing a client's state.
 
 
 ## Resources allocation
