@@ -24,6 +24,8 @@ It is not mandatory to write code for test the application. Client testing would
 
 ---
 
+
+
 ---
 <details>
 <summary>
@@ -77,6 +79,16 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+The client is a simple javascript web page in http://localhost:5000/admin/ through which a user can:
+- browse events in an area (that exists in the db)
+- add new events to areas 
+- browse all events and areas
+- Delete areas and events
+
+So essentially the client is meant for administrative tasks such as for an event orgranizer.
+
+![Image of the UI functionality:](https://github.com/mitjakarki/pwp-speedrunning/raw/master/client_ui.png)
+
 ### Functional requirements
 
 ---
@@ -115,7 +127,9 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*
+![Image of the UI functionality:](https://github.com/mitjakarki/pwp-speedrunning/raw/master/usecase_diagram.png)
 
+In addition to administrative tasks that include almost all the API functionality, the client could be modified to suit end users looking for events (either anywhere or in an area)
 
 
 ## Client design
