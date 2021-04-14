@@ -127,7 +127,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 :pencil2: *Write here your text*
-![Image of the UI functionality:](https://github.com/mitjakarki/pwp-speedrunning/raw/master/usecase_diagram.png)
+![Image of the UI functionality:](https://github.com/mitjakarki/pwp-speedrunning/raw/master/usecase_diagram2.png)
 
 In addition to administrative tasks that include almost all the API functionality, the client could be modified to suit end users looking for events (either anywhere or in an area)
 
