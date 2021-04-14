@@ -208,7 +208,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Add resource table|Mitja Kärki|1h| 
 |||| 
 |||| 
 |||| 
