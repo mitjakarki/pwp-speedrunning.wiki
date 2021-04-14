@@ -76,6 +76,13 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Event collection|Retrieve all the events|||Create a new event to the collection|| 
+|Event item|Retrieve specific event|Modifies the event details|||Delete the event|  
+|Area collection|Retrieve all the areas available|||Create a new area||  
+|Area item|Retrieve area information|Modify area information|||Deletes an area| 
+|Events by area|List all events happening in an area|||||  
 
 
 ## Resources implementation
