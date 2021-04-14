@@ -165,7 +165,8 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+GUI diagram of the main page. The other pages are similar.
+![GUI diagram:](https://github.com/mitjakarki/pwp-speedrunning/raw/master/gui_diagram1.png)
 
 ### Screen workflow
 
