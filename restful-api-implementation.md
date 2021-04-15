@@ -210,7 +210,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |:------: |:----------:|:----------------:|
 |Add resource table|Mitja Kärki|1h| 
 |API codes and tests|Eetu Laukka|12h| 
-|API implementation|Antti Keränen| 3h| 
+|API implementation|Antti Keränen| 5h| 
 |||| 
 
 
