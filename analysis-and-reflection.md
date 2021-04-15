@@ -76,8 +76,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+As per original design, a ticket booking system could be implemented to the API. This would include creating user profiles as well as ticket items.
 
+The current client UI is crude and could use a proper visual layout and prettier elements overall to improve the user experience. In addition, different levels of access levels would need to be implemented for the client to be usable in real world applications. For example, it now only has an admin panel with unlimited rights - a regular user would need a restricted view.
 
 
 ## Lessons learnt
@@ -114,8 +115,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-
-:pencil2: *Write here your text*
+None of the team members had previous experience in API design nor client design. The project was a nice introduction to what is required of a minimal and modern web API. We were already familiar with HTTP methods and SQL but creating, testing and documenting a whole system is the main takeout of the project.
 
 
 
@@ -154,8 +154,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
-
+The easiest thing in the project was creating the resources since it is mostly copy-paste and rename from the exercises. The hardest part was developing the client since none of us really had programmed in javascript before. Also, we underestimated the amount of work and initially planned too much resources (ticket purchasing) but did not implement them in the end. Furthermore, all the documentation took a surpising amount of time even though it was not that hard to do.
 
 
 ## Comments about the course
@@ -192,13 +191,13 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+A widely applicable course introducing industry-standard techniques will surely prove to be useful in the working life. It is nice that the students are able to do extra work to raise their grade or just stick with the basics if busy.
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Analysis and reflection|Mitja Kärki|1h| 
 |||| 
 |||| 
 |||| 
