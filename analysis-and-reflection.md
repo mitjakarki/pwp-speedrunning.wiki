@@ -191,7 +191,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-A widely applicable course introducing industry-standard techniques will surely prove to be useful in the working life. It is nice that the students are able to do extra work to raise their grade or just stick with the basics if busy. However, the exercises require a lot of time and effort.
+A widely applicable course introducing industry-standard techniques will surely prove to be useful in the working life. It is nice that the students are able to do extra work to raise their grade or just stick with the basics if busy. However, the exercises require a lot of time and effort. The unit tests perhaps need more attention, maybe add them to an exercise as mandatory returnable.
 
 
 ## Resources allocation
