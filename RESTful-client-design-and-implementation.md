@@ -285,7 +285,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Documentation and diagrams|Mitja Kärki|5 h| 
+|Documentation and diagrams|Mitja Kärki|7 h| 
 |Client implementation|Eetu Laukka|10h| 
 |Resources and api implementation|Antti Keränen|1 h| 
 |||| 
