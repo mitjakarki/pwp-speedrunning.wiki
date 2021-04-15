@@ -287,6 +287,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|:----------------:|
 |Documentation and diagrams|Mitja Kärki|5 h| 
 |Client implementation|Eetu Laukka|10h| 
-|||| 
+|Resources and api implementation|Antti Keränen|5 h| 
 |||| 
 |||| 
