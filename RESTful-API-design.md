@@ -316,6 +316,6 @@ The server does not keep track of the clients even if a client may do so for the
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Apiary document|Antti Keränen|5h| 
-|REST conformance|Mitja Kärki|1h| 
+|REST conformance & its fixes|Mitja Kärki|2h| 
 |Resource designs|Eetu Laukka|3h| 
 |||| 
