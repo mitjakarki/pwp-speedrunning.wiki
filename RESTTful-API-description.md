@@ -93,9 +93,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 :pencil2: *Write your text here*
 
-This Web API provides provides the functionality to list nearby events and make reservations for them. Events can be listed by geographic location and time. Each event listed contains information about its available tickets.
-To make reservation to events, a user needs to be registered to the system. The Web API keeps control of the user and keeps track of user's reservations. A user may list and manage (add, delete, edit) their reservations via the API.
-Users are registered using their personal information and the API keeps them controlled as profiles to make the reservation information reliable and trustful for clients. 
+## NOTE: items with ~~strikethrough~~ were not implemented in the final deliverable since they added too much complexion to the project
+
+This Web API provides provides the functionality to list nearby events ~~and make reservations for them~~. Events can be listed by geographic location and time. ~~Each event listed contains information about its available tickets~~.
+~~To make reservation to events, a user needs to be registered to the system. The Web API keeps control of the user and keeps track of user's reservations. A user may list and manage (add, delete, edit) their reservations via the API.
+Users are registered using their personal information and the API keeps them controlled as profiles to make the reservation information reliable and trustful for clients. ~~
 
 Our Web API is useful for the need of making a market system for events that provide real time information about them. With this API system users can provide information as schedule and location to help then system users to make their arrangements. Also it provides the selling possibility as a market for the event organizers to show customers the upcoming events. System is simple and smooth service with low cost to provide a perfect customer experience.
 
@@ -274,7 +276,7 @@ Eventbrite API is a REST API as well since its listed interface is HTTP methods 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|db diagram and finding related work|Eetu Laukka|3h| 
+|db diagram and finding related work|Eetu Laukka|2h| 
 |Writing description, fixing desc.|Mitja Kärki|3h| 
 |Writing descriptions|Antti Keränen |3h| 
 |||| 
