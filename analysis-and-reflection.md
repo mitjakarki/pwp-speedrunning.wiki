@@ -206,7 +206,7 @@ A widely applicable course introducing industry-standard techniques will surely 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Analysis and reflection|Mitja Kärki|1h| 
-|||| 
+|Reflection|Eetu Laukka|1h| 
 |||| 
 |||| 
 |||| 
