@@ -107,9 +107,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-## EDIT: The lines with ~~strikethrough~~ were not implemented in the final deliverable
+## EDIT: The items with ~~strikethrough~~ were not implemented in the final deliverable
 
-:pencil2: *Table User*
+:pencil2: ~~*Table User*~~
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -153,7 +153,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |timezone|DateTime|||||
 |currency|String|3 length||||
 
-:pencil2: *Table Reservation*
+:pencil2: ~~*Table Reservation*~~
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -164,7 +164,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |paid|Bool|True or False|If the customer has paid the reservation|not null||
 |created_at|Datetime||When the reservation was made|not null||
 
-:pencil2: *Table Ticket*
+:pencil2: ~~*Table Ticket*~~
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -310,7 +310,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |db implementation and tests| Eetu Laukka |6h| 
-|Planning and meetings| Mitja Kärki |3h| 
+|Planning and meetings, final edits| Mitja Kärki |3h| 
 |Planning and meetings| Antti Keränen |3h| 
 |||| 
 |||| 
