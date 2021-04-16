@@ -76,9 +76,13 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-As per original design, a ticket booking system could be implemented to the API. This would include creating user profiles as well as ticket items.
+As per original design, a ticket booking system could be implemented to the API. This would include creating user profiles as well as ticket items and reservations.
 
 The current client UI is crude and could use a proper visual layout and prettier elements overall to improve the user experience. In addition, different levels of access levels would need to be implemented for the client to be usable in real world applications. For example, it now only has an admin panel with unlimited rights - a regular user would need a restricted view.
+
+Also, there should be more links made. For example it could be a good idea to have access to list of all areas from all the resources. And two entry points would also make sense now it goes to Areas but maybe also to events could be a good idea.
+
+The API should be made to support different countries too with different areas.
 
 
 ## Lessons learnt
@@ -116,6 +120,10 @@ Discuss in this section the things that you would have done differently if you s
 
 
 None of the team members had previous experience in API design nor client design. The project was a nice introduction to what is required of a minimal and modern web API. We were already familiar with HTTP methods and SQL but creating, testing and documenting a whole system is the main takeout of the project.
+
+We would make the original design more modular. We could make different APIs from them and connect them as one big application. For example, the booking and user handling could be on API and the current implemented API a second one. Thus we could give access to the already implemented API to anyone so they can easily add events to the API. We would also like to design the UI from beginning for the client. Since now we went with the course exercise implementation to save time. But nicer and customized UI would be great.
+
+Also some of the tests are missing so focusing on those special cases would be in need.
 
 
 
