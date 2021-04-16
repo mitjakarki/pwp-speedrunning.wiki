@@ -107,7 +107,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-## NOTE: The items with ~~strikethrough~~ were not implemented in the final deliverable
+## NOTE: The items with ~~strikethrough~~ were not implemented in the final deliverable due to unnecessary complexion
 
 :pencil2: ~~*Table User*~~
 
