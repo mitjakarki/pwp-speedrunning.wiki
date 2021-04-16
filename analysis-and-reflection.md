@@ -207,6 +207,6 @@ A widely applicable course introducing industry-standard techniques will surely 
 |:------: |:----------:|:----------------:|
 |Analysis and reflection|Mitja Kärki|1h| 
 |Reflection|Eetu Laukka|1h| 
-|||| 
+|Review reflection| Antti Keränen| 1h| 
 |||| 
 |||| 
