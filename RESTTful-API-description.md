@@ -151,11 +151,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 Events are goods that users can request to make a reservation for or create new ones for other users to make reservations. Every event contains detailed information for the event area, status, schedule, event managers, available tickets for reservations and also the information for the additional resources like locations and reservations.
 
-Available tickets are connected to its parent event and represents the reservation availability of them. Each ticket is assigned a unique identifier. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.
+Available tickets are connected to its parent event and represents the reservation availability of them. ~~Each ticket is assigned a unique identifier. After the reservation ticket becomes unavailable to reserve any other user and it starts keeping a reference to the user who made the reservation.~~
 
-As shown in the diagram, a reservation is an instance that combines the information of a ticket and a user. A reservation request gets accepted by the event a ticket is available to the requested event. A reservation holds metadata: its payment status and a timestamp.
+~~As shown in the diagram, a reservation is an instance that combines the information of a ticket and a user. A reservation request gets accepted by the event a ticket is available to the requested event. A reservation holds metadata: its payment status and a timestamp.~~
 
-Users are agents in the environment in which they perform actions for the events and requests. A consumer user can add or delete reservations for tickets. A consumer user can add, delete and modify their user profile details. An event organizer user can add and delete events or modify existing ones. All users can also access the information for the events and additional details without changing them.
+~~Users are agents in the environment in which they perform actions for the events and requests. A consumer user can add or delete reservations for tickets. A consumer user can add, delete and modify their user profile details. An event organizer user can add and delete events or modify existing ones. All users can also access the information for the events and additional details without changing them.~~
 
 Countries are concepts for providing local information to the users. A user is identified by their country.
 
