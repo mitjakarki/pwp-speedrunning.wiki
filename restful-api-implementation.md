@@ -209,7 +209,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Add resource table|Mitja Kärki|1h| 
-|API codes and tests|Eetu Laukka|12h| 
+|API codes and tests|Eetu Laukka|14h| 
 |API implementation|Antti Keränen| 5h| 
 |||| 
 
