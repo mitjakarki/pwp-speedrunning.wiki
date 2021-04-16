@@ -107,6 +107,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
+## EDIT: The lines with ~~strikethrough~~ were not implemented in the final deliverable
+
 :pencil2: *Table User*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
