@@ -80,7 +80,7 @@ As per original design, a ticket booking system could be implemented to the API.
 
 The current client UI is crude and could use a proper visual layout and prettier elements overall to improve the user experience. In addition, different levels of access levels would need to be implemented for the client to be usable in real world applications. For example, it now only has an admin panel with unlimited rights - a regular user would need a restricted view.
 
-Also, there should be more links made. For example it could be a good idea to have access to list of all areas from all the resources. Two entry points, one for event collection and one for areas collection.
+Also, there should be more links made. For example it could be a good idea to have access to list of all areas from all the resources. Two entry points, one for event collection and one for areas collection. At the moment if there would not be events, the event collection would not be accessible. That's why the entry points would be better have.
 
 The API should be made to support different countries too with different areas.
 
